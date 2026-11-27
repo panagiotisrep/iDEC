@@ -15,7 +15,6 @@
  ************************************************************/
 
 float gaussian(float mean, float sigma) {
-    /*
     float v1, v2;
     float s;
     float x;
@@ -31,9 +30,6 @@ float gaussian(float mean, float sigma) {
     x = x * sigma + mean;
 
     return (x);
-    */
-   // a little bit hacking here
-   return (uniform(0.0f, 1.0f) > 0.5f ? 1.0f:-1.0f);
 }
 
 /************************************************************
